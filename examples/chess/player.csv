@@ -1,0 +1,5 @@
+name,fide_id,birth_year,gender,federation,fide_title,rating_standard,rating_rapid,rating_blitz
+Demo Player A,100001,1990,Male,France,,1800,1750,1700
+Demo Player B,100002,1991,Male,France,,1780,1730,1680
+Demo Player C,100003,1992,Male,France,,1720,1700,1650
+Demo Player D,100004,1993,Male,France,,1690,1660,1600

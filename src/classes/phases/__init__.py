@@ -1,0 +1,1 @@
+"""Phases de competition."""

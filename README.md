@@ -83,4 +83,4 @@ Academic supervisor: Aurélien Petitfrere.
 
 I contributed to the group design and implementation and worked with the team on the challenges of loading heterogeneous datasets. This is a portfolio copy of the collaborative project, not a claim of sole authorship. The original implementation, tests, interface and MIT licence are retained; the portfolio changes are documentation, screenshots and a separate runnable synthetic example.
 
-This copy remains private pending discussion with the team about public sharing. See [LICENSE](LICENSE).
+This portfolio copy is shared with the agreement of the team. The original course datasets are not included. See [LICENSE](LICENSE).
